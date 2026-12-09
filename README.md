@@ -335,4 +335,29 @@ Vasta pärast praktilise töö tegemist järgmistele küsimustele:
 9. Mida tähendab testitulemus `PASS`?
 10. Miks on kasulik kirjutada teste enne või pärast funktsiooni muutmist?
 
+## 10. Enesekontroll
+Vastus:
+1. Mis on JavaScript?
+See on programmeerimiskeel, mida kasutatakse peamiselt veebilehtede interaktiivseks muutmiseks, aga ka serverirakenduste loomiseks
+2. Milleks kasutatakse Node.js-i?
+See on keskkond, mis võimaldab käivitada JavaScripti koodi väljaspool veebibrauserit (näiteks serverites või sinu arvuti terminalis)
+3. Mis on funktsioon?
+See on korduvkasutatav koodiplokk, mis täidab kindlat ülesannet, võtab vajadusel vastu sisendandmeid (parameetreid) ja tagastab tulemuse
+4. Mis on funktsiooni nimi ja mis on funktsiooni väljakutse?
+Funktsiooni nimi on identifikaator, mille abil funktsioon defineeritakse ja ära tuntakse (nt liida)
+Funktsiooni väljakutse on käsk, mis paneb selle funktsiooni tööle (nt liida(2, 3))
+5. Mis on ühiktestimine (unit testing)?
+See on tarkvara testimise viis, kus kontrollitakse programmi kõige väiksemaid osi (nt üksikuid funktsioone) eraldiseisvalt, et veenduda nende õiges töös
+6. Mis on Jest?
+See on populaarne JavaScripti testimisraamistik (tööriist), millega on lihtne kirjutada ja käivitada automaatteste
+7. Milleks kasutatakse test() käsku?
+Seda kasutatakse Jestis ühe konkreetse testjuhtumi määratlemiseks ja kirjeldamiseks
+8. Milleks kasutatakse expect() ja .toBe()?
+expect() võtab vastu väärtuse, mida sinu kood tootis
+toBe() võrdleb seda väärtust oodatud tulemusega, et kontrollida, kas need on täpselt võrdsed
+9. Mida tähendab testitulemus PASS?
+See tähendab, et test läks edukalt läbi – kood töötas täpselt nii, nagu oodati
+10. Miks on kasulik kirjutada teste enne või pärast funktsiooni muutmist?
+Testid annavad kiire kindlustunde, et muudatused parandasid koodi ega lõhkunud kogemata olemasolevat ja varem töötanud funktsionaalsust
+
 **Pea meeles:** JavaScript on programmeerimiskeel, funktsioon on kontrollitav programmi osa, ühiktestimine on selle osa kontrollimine ning Jest on tööriist, millega teste käivitame.
