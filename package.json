@@ -1,0 +1,12 @@
+{
+  "name": "unit-testing-practice",
+  "version": "1.0.0",
+  "description": "Algaja ühiktestimise harjutus JavaScripti ja Jestiga",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
