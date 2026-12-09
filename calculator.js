@@ -25,12 +25,9 @@ function isEven(number) {
     return number % 2 === 0;
 }
 
-// Selles funktsioonis on tahtlik viga.
-// Funktsioon peaks arvutama 10% soodustuse,
-// kuid praegu arvutab see 50% soodustuse.
-// Õpilaste ülesanne on viga testi abil avastada ja parandada.
+// Viga parandatud: 10% soodustus tähendab, et klient maksab 90% hinnast.
 function getDiscount(price) {
-    return price * 0.5;
+    return price * 0.9;
 }
 
 module.exports = {
@@ -41,4 +38,4 @@ module.exports = {
     isPositive,
     isEven,
     getDiscount
-};
+}
